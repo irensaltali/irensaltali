@@ -1,23 +1,22 @@
 <div align="center">
 
-<a href="https://bit.ly/m/irensaltali">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=800&color=00D1B2&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+%C4%B0ren+Saltal%C4%B1+%E2%80%94+Engineer%2C+Creator%2C+Builder.;Streaming+petabytes.+Shipping+products.+Scaling+teams.;Distributed+Systems+%E2%80%A2+Cloud+%E2%80%A2+AI+%E2%80%A2+Edge" alt="İren Saltalı" />
+<a href="https://irensaltali.com/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=800&color=00D1B2&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+%C4%B0ren+Saltal%C4%B1+%E2%80%94+Engineer%2C+Creator%2C+Builder.;Streaming+Data+%E2%80%A2+Cloud+Platforms+%E2%80%A2+Developer+Tools" alt="İren Saltalı" />
 </a>
 
 ### `Software Engineer` · `Architect` · `Product Creator` · `Founder @ 4AI Teknoloji`
 
-I design & operate **petabyte-scale** streaming platforms, ship **edge-native** products, and lead teams that turn raw events into decisions. 10+ years across **Flink · Kafka · ClickHouse · AWS · Cloudflare**.
+I’m a software engineer and founder based in Ankara, Türkiye. I’ve spent 10+ years building distributed systems, from petabyte-scale streaming pipelines to products on the edge. My current focus is serverless infrastructure, retrieval, and developer tools.
 
 <p>
   <img src="https://img.shields.io/badge/Ankara%2C%20T%C3%BCrkiye-0A0A0A?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to%20B2B%20%26%20Remote-00C853?style=flat-square&logo=protonmail&logoColor=white" />
   <img src="https://img.shields.io/badge/MSc%20ITU%20%2B%20AGH%20Krakow-1A1A1A?style=flat-square&logo=readthedocs&logoColor=white" />
   <a href="https://aws.amazon.com/developer/community/community-builders/"><img src="https://img.shields.io/badge/AWS%20Community%20Builder-FF9900?style=flat-square&logo=amazonaws&logoColor=white" /></a>
   <a href="https://www.meetup.com/ankara-aws-user-group/"><img src="https://img.shields.io/badge/AWS%20UG%20Ankara%20Leader-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" /></a>
   <a href="https://kommunity.com/cloud-turkiye"><img src="https://img.shields.io/badge/Cloud%20T%C3%BCrkiye%20Co--Organizer-1A73E8?style=flat-square&logo=googlecloud&logoColor=white" /></a>
 </p>
 
-<a href="https://bit.ly/m/irensaltali"><img src="https://img.shields.io/badge/links-bit.ly%2Fm%2Firensaltali-111?style=for-the-badge&logo=bitly&logoColor=ee6123" /></a>
+<a href="https://irensaltali.com/"><img src="https://img.shields.io/badge/Website-irensaltali.com-111?style=for-the-badge" alt="Personal website" /></a>
 <a href="https://4aiteknoloji.com/"><img src="https://img.shields.io/badge/company-4AI%20Teknoloji-00D1B2?style=for-the-badge&logo=rocket&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/irensaltali/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://x.com/irensaltali"><img src="https://img.shields.io/badge/%40irensaltali-000?style=for-the-badge&logo=x&logoColor=white" /></a>
@@ -31,11 +30,18 @@ I design & operate **petabyte-scale** streaming platforms, ship **edge-native** 
 ```yaml
 name:     İren Saltalı
 role:     Software Engineer · Architect · Product Creator · Founder
-focus:    distributed systems · streaming · cloud-native · edge · AI
-now:      Founder @ 4AI Teknoloji — building products at the edge
+focus:    distributed systems · streaming · serverless · retrieval
+now:      Founder @ 4AI Teknoloji
 prev:     Software Engineer @ Edge Delta · CTO @ Wope · Co-Founder @ image4.io
-traits:   context-over-control · TDD · cost-aware · ships things
 ```
+
+---
+
+### `> current work`
+
+- **4AI Cloud** builds AWS platforms, Cloudflare edge infrastructure, and streaming data pipelines. [4AI Cloud](https://cloud.4aiteknoloji.com/)
+- **4AI Labs** builds developer tools. [4AI Labs](https://labs.4aiteknoloji.com/)
+- **Data for EV** brings station locations, connector availability, and tariffs across Türkiye into one API with an OCPI 2.3.0-compatible data model. [Data for EV](https://dataforev.com/)
 
 ---
 
@@ -58,45 +64,22 @@ traits:   context-over-control · TDD · cost-aware · ships things
 <td width="33%" valign="top">
 
 **[Serverless API Gateway](https://serverlessapigateway.com/)**
-<br/>Edge-native API gateway on Cloudflare Workers. Dynamic routing, stateless JWT, CI/CD via GitHub Actions. Powers **w8w** — an OSS serverless workflow engine for DAGs & event-driven jobs.
-<br/>`Workers` `TS` `JWT`
+<br/>Open-source API gateway for Cloudflare Workers with path- and method-based routing, JWT authentication, and Worker service bindings.
+<br/>`Workers` `JWT`
 
 </td>
 <td width="33%" valign="top">
-
-**[Zenrise](https://zenrise.app/)**
-<br/>Native iOS moment-tracker that syncs routines with circadian rhythms. Full lifecycle: IAP, paywalls, auto-renew, background tasks, live widgets.
-<br/>`Swift` `StoreKit` `WidgetKit`
-
-</td>
-<td width="33%" valign="top">
-
-**[Send Fax Pro](https://sendfax.pro/en/)**
-<br/>Native Swift iOS app for secure document fax. Edge-detection scanning, global fax routing, real-time delivery tracking — shipped end-to-end on the App Store.
-<br/>`Swift` `Vision` `APIs`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
 
 **[Mailhook.in](https://mailhook.in/)**
-<br/>Turn any inbox into a webhook. Capture, inspect & replay email → HTTP for developers building on top of email.
+<br/>Capture inbound email and webhook payloads in one inbox to test and troubleshoot integrations.
 <br/>`Email` `Webhooks` `Serverless`
 
 </td>
-<td valign="top">
+<td width="33%" valign="top">
 
 **[Disposable Check](https://disposablecheck.irensaltali.com/)**
 <br/>Free, fast API that detects disposable / throwaway email addresses — ship cleaner signups in one HTTP call.
 <br/>`API` `Anti-abuse` `Edge`
-
-</td>
-<td valign="top">
-
-**[Bilsem Kids](https://bilsemkids.com/)**
-<br/>Educational tech platform for gifted-student (BİLSEM) exam prep in Türkiye — games, drills & progress analytics.
-<br/>`EdTech` `Mobile` `Kids`
 
 </td>
 </tr>
@@ -139,6 +122,7 @@ traits:   context-over-control · TDD · cost-aware · ships things
 
 ### `> open source picks`
 
+- **[Sekvona](https://seknova.irensaltali.com/)** — MIT-licensed desktop browser workspace with isolated profiles, encrypted cloud sync, and an MCP gateway.
 - **[serverlessapigateway](https://github.com/irensaltali/serverlessapigateway)** — ⭐ edge-native API gateway on Cloudflare Workers with dynamic routing & JWT auth.
 - **[disposable-check](https://github.com/irensaltali/disposable-check)** — free disposable-email detection API.
 - **[cloudflare-logs-to-aws-firehose](https://github.com/irensaltali/cloudflare-logs-to-aws-firehose)** — stream CF logs into Firehose for ClickHouse/S3 analytics.
@@ -162,7 +146,11 @@ traits:   context-over-control · TDD · cost-aware · ships things
 
 ---
 
-### `> articles & research`
+### `> writing & research`
+
+I write about cloud architecture, API design, and practical AI workflows. [Writing](https://irensaltali.com/writing/)
+
+I also maintain free browser-side utilities for working with text, images, and PDFs. [Tools](https://irensaltali.com/tools/)
 
 Peer-reviewed work on audio scene understanding and multi-modal agents — full list on my [**Google Scholar**](https://scholar.google.com/citations?user=IYNwIy4AAAAJ&hl=tr) profile.
 
@@ -200,8 +188,8 @@ Peer-reviewed work on audio scene understanding and multi-modal agents — full 
 
 - **AWS User Group Ankara — Leader** → [meetup.com/ankara-aws-user-group](https://www.meetup.com/ankara-aws-user-group/)
 - **Cloud Türkiye — Co-Organizer** → [kommunity.com/cloud-turkiye](https://kommunity.com/cloud-turkiye)
-- **AWS Community Day Turkey** — organizing Türkiye's largest AWS community event every year → [aws.cloudturkey.io](https://aws.cloudturkey.io/)
-- **AWS Community Builder** since 2020 · **Cloud & Serverless Turkey** co-organiser since 2018
+- **AWS Community Day Türkiye** — community event organization. [AWS Community Day Türkiye](https://aws.cloudturkey.io/)
+- **AWS Community Builder**
 
 ---
 
@@ -224,12 +212,10 @@ Peer-reviewed work on audio scene understanding and multi-modal agents — full 
 
 ### `> let's talk`
 
-Architecting streaming data · scaling cloud platforms · building edge-native products · mentoring senior ICs.
+Get in touch about streaming data, AWS and Cloudflare architecture, or developer tools.
 
 <a href="mailto:iren@saltali.com"><img src="https://img.shields.io/badge/iren%40saltali.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://bit.ly/m/irensaltali"><img src="https://img.shields.io/badge/all%20links-111?style=for-the-badge&logo=linktree&logoColor=43E55E" /></a>
 <a href="https://4aiteknoloji.com/"><img src="https://img.shields.io/badge/4aiteknoloji.com-00D1B2?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-
-<sub>Built with ClickHouse tea and Kafka coffee in Ankara.</sub>
 
 </div>
