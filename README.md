@@ -4,9 +4,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=800&color=00D1B2&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+%C4%B0ren+Saltal%C4%B1+%E2%80%94+Engineer%2C+Creator%2C+Builder.;Streaming+Data+%E2%80%A2+Cloud+Platforms+%E2%80%A2+Developer+Tools" alt="İren Saltalı" />
 </a>
 
-### `Software Engineer` · `Architect` · `Product Creator` · `Founder @ 4AI Teknoloji`
+### Staff Software Engineer at Mindsite · Engineer & Independent Creator at 4AI Info Tech
 
-I’m a software engineer and founder based in Ankara, Türkiye. I’ve spent 10+ years building distributed systems, from petabyte-scale streaming pipelines to products on the edge. My current focus is serverless infrastructure, retrieval, and developer tools.
+I’m a Staff Software Engineer at Mindsite, based in Ankara, Türkiye. I’ve spent 10+ years building distributed systems, from petabyte-scale streaming pipelines to products on the edge. My current focus is serverless infrastructure, retrieval, and developer tools.
 
 <p>
   <img src="https://img.shields.io/badge/Ankara%2C%20T%C3%BCrkiye-0A0A0A?style=flat-square&logo=googlemaps&logoColor=white" />
@@ -29,15 +29,18 @@ I’m a software engineer and founder based in Ankara, Türkiye. I’ve spent 10
 
 ```yaml
 name:     İren Saltalı
-role:     Software Engineer · Architect · Product Creator · Founder
+role:     Staff Software Engineer · Engineer & Independent Creator
 focus:    distributed systems · streaming · serverless · retrieval
-now:      Founder @ 4AI Teknoloji
-prev:     Software Engineer @ Edge Delta · CTO @ Wope · Co-Founder @ image4.io
+now:      Staff Software Engineer @ Mindsite · Engineer & Independent Creator @ 4AI Info Tech
+prev:     Staff Software Engineer @ Edge Delta · CTO & Co-founder @ Wope · Technical Co-founder @ image4.io
 ```
 
 ---
 
 ### `> current work`
+
+- **Mindsite** — Staff Software Engineer, full-time and remote since July 2026.
+- **4AI Info Tech** — Engineer & Independent Creator since December 2018. I founded the company to build and launch image4.io.
 
 - **4AI Cloud** builds AWS platforms, Cloudflare edge infrastructure, and streaming data pipelines. [4AI Cloud](https://cloud.4aiteknoloji.com/)
 - **4AI Labs** builds developer tools. [4AI Labs](https://labs.4aiteknoloji.com/)
@@ -49,8 +52,8 @@ prev:     Software Engineer @ Edge Delta · CTO @ Wope · Co-Founder @ image4.io
 
 | Where | What shipped |
 |---|---|
-| **Edge Delta** — Staff Software Engineer, Data & Platform | Flink + Kafka + ClickHouse on S3 pipeline ingesting **petabytes/day** of logs, metrics & traces at **sub-minute latency** and **99.999%** availability. Authored outlier-detection & deploy-fault algorithms in Go/Java/Python. |
-| **Wope** — CTO | Architected a ClickHouse microservices platform (**35+ services**) processing **25B+ rows/month**. Executed a **zero-downtime** cross-vendor DB migration of billions of rows. Led a **20-person** engineering org. |
+| **Edge Delta** — Staff Software Engineer, Data & Platform (Aug 2024 – Nov 2025) | Flink + Kafka + ClickHouse on S3 pipeline ingesting **petabytes/day** of logs, metrics & traces at **sub-minute latency** and **99.999%** availability. Authored outlier-detection & deploy-fault algorithms in Go/Java/Python. |
+| **Wope** — CTO & Co-founder (Oct 2021 – Jun 2024) | Architected a ClickHouse microservices platform (**35+ services**) processing **25B+ rows/month**. Executed a **zero-downtime** cross-vendor DB migration of billions of rows. Led a **20-person** engineering org. |
 | **image4.io** — Technical Co-Founder | Global image-optimization SaaS: edge compute, CDN, C++ image pipeline, .NET Core console & API. |
 | **Notedu** — Founder | Marketplace for lecture notes — **30K monthly users, zero ad spend**, organic SEO. |
 | **Turkish Navy** — Software Engineer & Officer | Isolated server fleets, Ada warfare software, CTF-151 ops (UN, Gulf of Aden). |
